@@ -4,9 +4,9 @@
 *  une bouton main libre(FreeHand):permettant a l'utilisateur de dessiner d'une maniére libre ce qu'il veut.
 * une bouton permettant l'utilisation des fleshes.
 * une bouton ;permettant l'utilisation des lignes.
-*une bouton permettant de choisir un couleur désirer(tous types de couleurs).
-*un bouton pour le sauvegarde.
-*finalement une bouton pour quitter le logiciel. 
+* une bouton permettant de choisir un couleur désirer(tous types de couleurs).
+* un bouton pour le sauvegarde.
+* finalement une bouton pour quitter le logiciel. 
 
 
 
